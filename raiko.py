@@ -6,4 +6,5 @@ chat.load_memory()
 # Main loop for the coversation
 while cond:
     cond = chat.main()
+
     
